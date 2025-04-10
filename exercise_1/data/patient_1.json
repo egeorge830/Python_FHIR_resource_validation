@@ -37,5 +37,31 @@
       "system": "http://hospital.smarthealthit.org",
       "value": "5678952"
     }
+  ],
+    "telecom": [
+  {
+    "system": "phone",
+    "value": "(03) 5555 6473",
+    "use": "work",
+    "rank": 1
+  }
+],
+  "address": [
+    {
+      "use": "home",
+      "type": "both",
+      "text": "133, Hine Street, Indianapolis, USA",
+      "line": [
+        "534 Erewhon St"
+      ],
+      "city": "Indianapolis",
+      "district": "Marion",
+      "state": "IN",
+      "postalCode": "46202",
+      "country": "USA",
+      "period": {
+        "start": "1974-12-25"
+      }
+    }
   ]
-}
+  }
